@@ -109,3 +109,9 @@ Internship Task 3 – Coffee Rating Application
 ## Application Screenshot
 
 ![Coffee Rating Application](screenshots/home.png)
+
+## 🌐 Live Demo
+
+**Live Website:** https://coffee-rating-app-w7e5.onrender.com
+
+Click here to try the application: [Coffee Rating Application](https://coffee-rating-app-w7e5.onrender.com)
