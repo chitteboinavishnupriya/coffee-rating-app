@@ -105,3 +105,7 @@ After running the app, take a screenshot of the home page and save it as `screen
 ## Author
 
 Internship Task 3 – Coffee Rating Application
+
+## Application Screenshot
+
+![Coffee Rating Application](screenshots/home.png)
