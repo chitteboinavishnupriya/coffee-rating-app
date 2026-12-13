@@ -1,0 +1,1 @@
+Run the app, capture the browser page, and save the image here as home.png.

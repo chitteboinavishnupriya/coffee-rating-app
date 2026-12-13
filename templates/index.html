@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#38251c">
+  <title>Coffee Rating | Vote for your favourite</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="eyebrow">THE DAILY BREW</div>
+      <h1>Which coffee wins<br><span>your vote?</span></h1>
+      <p>Every cup has a story. Pick your favourite and help it climb the leaderboard.</p>
+      <div class="hero-note"><span class="live-dot"></span> Live community leaderboard</div>
+    </header>
+
+    <section class="content" aria-labelledby="leaderboard-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark">COMMUNITY PICKS</p>
+          <h2 id="leaderboard-title">Coffee leaderboard</h2>
+        </div>
+        <div class="total"><strong id="total-votes">0</strong><span>total votes</span></div>
+      </div>
+      <div id="coffee-list" class="coffee-list" aria-live="polite">
+        <div class="loading">Brewing the leaderboard…</div>
+      </div>
+      <p id="message" class="message" role="status"></p>
+      <footer>One click = one vote. Your vote is saved to the database.</footer>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
